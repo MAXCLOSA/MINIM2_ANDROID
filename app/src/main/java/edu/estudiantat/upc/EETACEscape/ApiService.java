@@ -57,6 +57,9 @@ public interface ApiService {
     @PATCH("games/{id}")
     Call<GameSession> updateGame(@Path("id") String id, @Body GameUpdateRequest request);
 
+    @GET("media")
+    Call<List<Video>> getVideos();
+
     @POST("games")
     Call<GameSession> createGame(@Body GameRequest request);
 }

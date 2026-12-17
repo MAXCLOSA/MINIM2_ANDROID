@@ -65,6 +65,7 @@ public class HomeActivity extends AppCompatActivity {
         actions[4].setOnClickListener(v -> newGame());
         actions[5].setOnClickListener(v -> showHistory());
         findViewById(R.id.buttonLogout).setOnClickListener(v -> logout());
+        findViewById(R.id.buttonVideos).setOnClickListener(v -> startActivity(new Intent(this, VideosActivity.class)));
         validateSession();
     }
 
